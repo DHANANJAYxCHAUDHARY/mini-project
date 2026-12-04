@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: smart-posture-kiosk
+    runtime: docker
+    plan: starter   # free (512MB) tends to run out of memory with MediaPipe
+    healthCheckPath: /api/health
