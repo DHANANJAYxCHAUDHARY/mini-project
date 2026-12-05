@@ -1,13 +1,3 @@
----
-title: Smart Body Posture Recognition
-emoji: 🧍
-colorFrom: blue
-colorTo: green
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # Smart Body Posture Recognition & Guidance System
 ### GLA University • Department of Computer Science Engineering & Applications
 ### B.Tech CSE (III YEAR – VI SEM) (2025–26) • Mini-Project v1.0
@@ -18,6 +8,18 @@ pinned: false
 [![Flask](https://img.shields.io/badge/Flask-3.1%2B-lightgrey.svg)](https://flask.palletsprojects.com/)
 [![Tests](https://img.shields.io/badge/Pytest-22%20Passed-brightgreen.svg)](tests/)
 [![License](https://img.shields.io/badge/License-Academic%20Use-blue.svg)](#)
+
+## 🌐 Live Project (Cloud Deployment)
+
+<escape>🚀</escape> **Access the deployed application here:**
+
+### [Smart Body Posture Recognition & Guidance System – Live Demo](https://mini-project-production-d4a24cde.up.railway.app/)
+
+**Deployment Platform:** Railway
+
+The application is deployed on the cloud and can be accessed through the live URL above without requiring local installation.
+
+
 
 ---
 
@@ -156,6 +158,17 @@ To verify all 22 automated tests:
 ```bash
 python -m pytest tests -v
 ```
+
+
+### 🌍 Access the Cloud-Deployed Application
+
+You can access the deployed application directly using the following link:
+
+**Live URL:** https://mini-project-production-d4a24cde.up.railway.app/
+
+No local installation is required to access the hosted application.
+
+For local development and testing, follow the installation instructions below.
 
 ---
 
